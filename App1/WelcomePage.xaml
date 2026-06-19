@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App1.WelcomePage">
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+    <StackLayout Padding="20" VerticalOptions="Center">
+        <Label Text="Экран 1: Welcome" StyleClass="header-label"/>
+        <Entry x:Name="EntryName" Placeholder="Имя" StyleClass="input-entry" />
+        <Entry x:Name="EntrySurname" Placeholder="Фамилия" StyleClass="input-entry" />
+        <Label x:Name="LblError" TextColor="Red" IsVisible="False" StyleClass="error-label"/>
+
+        <!-- Кнопка Sign in переключает на 2-й экран (индекс 1) -->
+        <Button Text="Sign in" Clicked="BtnSignIn_Clicked" StyleClass="signin-button" />
+    </StackLayout>
+</ContentPage>

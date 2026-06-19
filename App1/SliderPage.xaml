@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App1.SliderPage">
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+    <StackLayout Padding="20" VerticalOptions="Center">
+        <Label x:Name="LblGreeting" StyleClass="signin-button" HorizontalTextAlignment="Center"/>
+        <Label Text="Экран 2: Настройка слайдера" StyleClass="header-label" Margin="0,20,0,10"/>
+
+        <!-- Слайдер с максимальным значением 100 -->
+        <Slider x:Name="MySlider" Minimum="0" Maximum="100" Value="50" Margin="20,0"/>
+        <Label x:Name="LblSliderVal" Text="50" HorizontalTextAlignment="Center" StyleClass="slider-text"/>
+    </StackLayout>
+</ContentPage>

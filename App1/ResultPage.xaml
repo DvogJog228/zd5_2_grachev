@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App1.ResultPage">
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+    <StackLayout Padding="20" VerticalOptions="Center">
+        <Label Text="Экран 3: Результат (Вариант 2)" StyleClass="header-label"/>
+
+        <!-- Кнопка Static по заданию -->
+        <Button Text="Static" Clicked="BtnStatic_Clicked" StyleClass="static-button" />
+
+        <Label x:Name="LblResult" Text="Нажмите кнопку Static" StyleClass="result-label" HorizontalTextAlignment="Center"/>
+    </StackLayout>
+</ContentPage>

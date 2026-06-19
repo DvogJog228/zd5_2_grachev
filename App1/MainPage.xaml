@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App1.MainPage"
+             StyleClass="welcome-page">
+
+    <!-- Экран 1: Welcome -->
+    <local:WelcomePage />
+
+    <!-- Экран 2: Калькулятор/Слайдер -->
+    <local:SliderPage />
+
+    <!-- Экран 3: Результат (Static) -->
+    <local:ResultPage />
+
+    <ContentPage.Resources>
+        <StyleSheet Source="/mystyles.css" />
+    </ContentPage.Resources>
+
+    <StackLayout Padding="20" VerticalOptions="Center">
+        <Label Text="Добро пожаловать!" StyleClass="header-label" />
+
+        <Entry x:Name="EntryName" Placeholder="Имя" StyleClass="input-entry" />
+        <Entry x:Name="EntrySurname" Placeholder="Фамилия" StyleClass="input-entry" />
+
+        <Label x:Name="LblError" TextColor="Red" IsVisible="False" StyleClass="error-label"/>
+
+        <Button Text="Sign in" x:Name="BtnSignIn" Clicked="BtnSignIn_Clicked" StyleClass="signin-button" />
+    </StackLayout>
+
+</ContentPage>
